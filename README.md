@@ -10,7 +10,7 @@
 
 | 프로젝트 | 소개 | 기술 |
 |---|---|---|
-| [**Shadowing-Daily**](https://github.com/chiprgmj/shadowing) · [바로 쓰기](https://chiprgmj.github.io/shadowing/) | 쓰고 있는 AI(ChatGPT·Gemini·Claude 등)로 내 수준·상황에 맞는 문장을 받아 매일 영어 쉐도잉하는 웹앱. 듣기→따라 말하기→혼자 말하기 반복, 끊어 읽기, 간격 반복 플래시카드, mp3 생성 | JavaScript, Web Speech API, localStorage, GitHub Pages |
+| [**Shadowing-Daily**](https://github.com/chiprgmj/shadowing) · [웹서비스 바로 가기](https://chiprgmj.github.io/shadowing/) | 쓰고 있는 AI(ChatGPT·Gemini·Claude 등)로 내 수준·상황에 맞는 문장을 받아 매일 영어 쉐도잉하는 웹앱. 듣기→따라 말하기→혼자 말하기 반복, 끊어 읽기, 간격 반복 플래시카드, mp3 생성 | JavaScript, Web Speech API, localStorage, GitHub Pages |
 | [**Dual-Listen**](https://github.com/chiprgmj/Dual-Listen) | 유튜브 영상을 영어 원본과 한국어 더빙으로 동시에 재생하고, 왼쪽·오른쪽 귀로 나눠 듣는 영어 학습용 크롬 확장 | JavaScript, Chrome Extension (MV3), Web Audio API |
 | [**Life-WOD**](https://github.com/chiprgmj/Life-WOD) | 목표를 매일의 퀘스트로 바꿔 주는 게임형 목표 관리 웹앱. AI 퀘스트 생성, 경험치·레벨, 아이템, 픽셀 아트 캐릭터 | TypeScript, Gemini API, Google Cloud Run |
 | [**Daily-WOD-Service**](https://github.com/chiprgmj/Daily-WOD-Service) | Life-WOD에서 게임 요소를 덜어내고, 목표에 맞춘 AI 할 일 가이드만 남긴 간결한 버전 | Google AI Studio, Gemini API |
