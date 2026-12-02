@@ -34,8 +34,8 @@
 
 ## 📫 연락처
 
-- Email: <!-- 이메일 주소를 넣어 주세요 -->
-- Portfolio: <!-- 노션 포트폴리오 링크를 넣어 주세요 -->
+- Email: mjkim.pro.0313@gmail.com
+- Portfolio: https://app.notion.com/p/chiprgmj/MINJI-KIM-PRODUCT-MANAGER-42840d71bb1d813694b7c93b6f09ce2e
 
 ---
 
