@@ -1,0 +1,49 @@
+# 안녕하세요, 김민지입니다 👋
+
+핀테크와 플랫폼 서비스에서 10년간 일한 **Product Manager**입니다.
+핀크, 광주은행, 헥토이노베이션에서 앱 서비스 기획과 운영을 담당했습니다.
+
+2026년에는 생성형 AI를 도구로 삼아, 기획한 서비스를 직접 구현하고 있습니다.
+직접 겪은 불편에서 문제를 정의하고, AI와 협업해 실제로 동작하는 결과물까지 만듭니다.
+
+## 🛠 프로젝트
+
+| 프로젝트 | 소개 | 기술 |
+|---|---|---|
+| [**Dual-Listen**](https://github.com/chiprgmj/Dual-Listen) | 유튜브 영상을 영어 원본과 한국어 더빙으로 동시에 재생하고, 왼쪽·오른쪽 귀로 나눠 듣는 영어 학습용 크롬 확장 | JavaScript, Chrome Extension (MV3), Web Audio API |
+| [**Life-WOD**](https://github.com/chiprgmj/Life-WOD) | 목표를 매일의 퀘스트로 바꿔 주는 게임형 목표 관리 웹앱. AI 퀘스트 생성, 경험치·레벨, 아이템, 픽셀 아트 캐릭터 | TypeScript, Gemini API, Google Cloud Run |
+| [**Daily-WOD-Service**](https://github.com/chiprgmj/Daily-WOD-Service) | Life-WOD에서 게임 요소를 덜어내고, 목표에 맞춘 AI 할 일 가이드만 남긴 간결한 버전 | Google AI Studio, Gemini API |
+| [**Youtube-Playlist-Video-Maker**](https://github.com/chiprgmj/Youtube-Playlist-Video-Maker) | 유튜브 재생목록을 파형 시각화, 레이아웃, 챕터 타임스탬프가 들어간 하나의 영상으로 만들어 주는 로컬 도구 | TypeScript, Vite, Bun |
+| [**suno_wav_downloader**](https://github.com/chiprgmj/suno_wav_downloader) | 다운로드 제한 정책 시행(2026.9.3)을 앞두고, 그동안 만든 내 곡을 고음질 WAV로 한 번에 백업하기 위해 만든 개인용 자동화 도구 | Python, Selenium |
+
+## 💼 경력
+
+- **헥토이노베이션** (2022–2026) · RROUND, TheSSEN Card 앱 PM
+- **Linger Studio** (2022) · 조각투자 서비스 PM
+- **광주은행** (2021–2022) · 디지털뱅킹 PM
+- **핀크 FINNQ** (2017–2021) · PM, 퍼포먼스 마케터
+- 그 이전 · YG Plus, 코리아세븐·SK플래닛
+
+**주요 성과:** W1–W4 리텐션 +30%p · DAU +78% · CAC 20% 절감
+
+## 🎓 학력 · 자격
+
+- San Francisco State University MBA (with distinction)
+- 부산대학교 국제무역학 학사
+- Coursera (2026): Google Project Management, Generative AI Leader, Generative AI for Project Managers, Google AI Essentials
+
+## 📫 연락처
+
+- Email: <!-- 이메일 주소를 넣어 주세요 -->
+- Portfolio: <!-- 노션 포트폴리오 링크를 넣어 주세요 -->
+
+---
+
+### English
+
+**Minji Kim**, Product Manager with 10 years in fintech and platform services (FINNQ, Kwangju Bank, Hecto Innovation).
+In 2026 I've been building my own product ideas end to end with generative AI tools, from problem definition to working software.
+
+Projects: **Dual-Listen** (Chrome extension for bilingual YouTube listening), **Life-WOD** / **Daily-WOD-Service** (AI goal and quest app), **Youtube-Playlist-Video-Maker**, **suno_wav_downloader**.
+
+MBA, San Francisco State University (with distinction).
