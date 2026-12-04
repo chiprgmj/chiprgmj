@@ -21,7 +21,7 @@
 
 - **헥토이노베이션** (2022–2026) · RROUND, 더쎈카드 앱 PM
 - **Linger Studio** (2022) · 음악 저작권 기반 조각투자 서비스 PM
-- **광주은행** (2021–2022) · 디지털뱅킹 PM
+- **광주은행** (2021–2022) · 디지털금융상품 PM
 - **핀크 FINNQ** (2017–2021) · PM, 퍼포먼스 마케터
 - 그 이전 · YG Plus, 코리아세븐·SK플래닛
 
@@ -31,7 +31,7 @@
 
 - San Francisco State University MBA (with distinction)
 - 부산대학교 국제무역학 학사
-- Coursera (2026): Google Project Management, Generative AI Leader, Generative AI for Project Managers, Google AI Essentials
+- Google Project Management, Generative AI Leader, Generative AI for Project Managers, Google AI Essentials
 
 ## 📫 연락처
 
