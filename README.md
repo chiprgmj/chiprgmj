@@ -16,6 +16,7 @@
 | [**Daily-WOD-Simple**](https://github.com/chiprgmj/Daily-WOD-Simple) ·<br> [웹서비스 바로 가기](https://remix-daily-quest-wod-8089.ai.studio/) | Daily-WOD-Game에서 게임 요소를 덜어내고, 목표에 맞춘 AI 할 일 가이드만 남긴 간결한 버전 | Google AI Studio, Gemini API |
 | [**Youtube-Playlist-Video-Maker**](https://github.com/chiprgmj/Youtube-Playlist-Video-Maker) | 유튜브 재생목록을 파형 시각화, 레이아웃, 챕터 타임스탬프가 들어간 하나의 영상으로 만들어 주는 로컬 도구 | TypeScript, Vite, Bun |
 | [**suno_wav_downloader**](https://github.com/chiprgmj/suno_wav_downloader) | 다운로드 제한 정책 시행(2026.9.3)을 앞두고, 그동안 만든 내 곡을 고음질 WAV로 한 번에 백업하기 위해 만든 개인용 자동화 도구 | Python, Selenium |
+| [**말랑몽작**](https://github.com/chiprgmj/mallang-mongjak) ·<br> [게임 하러 가기](https://chiprgmj.github.io/mallang-mongjak/) | 같은 그림 3개를 모아 없애는 웹 퍼즐 게임. 직접 디자인한 타일, 100단계, 전체·단계별 순위, 기기 간 이어하기 | JavaScript, Firebase (Firestore, Auth), GitHub Pages |
 
 ## 💼 경력
 
@@ -45,6 +46,6 @@
 **Minji Kim**, Product Manager with 10 years in fintech and platform services (FINNQ, Kwangju Bank, Hecto Innovation).
 In 2026 I've been building my own product ideas end to end with generative AI tools, from problem definition to working software.
 
-Projects: **Shadowing-Daily** (daily English shadowing web app that works with any AI chatbot), **Dual-Listen** (Chrome extension for bilingual YouTube listening), **Daily-WOD-Game** / **Daily-WOD-Simple** (AI goal and quest app), **Youtube-Playlist-Video-Maker**, **suno_wav_downloader**.
+Projects: **Shadowing-Daily** (daily English shadowing web app that works with any AI chatbot), **Dual-Listen** (Chrome extension for bilingual YouTube listening), **Daily-WOD-Game** / **Daily-WOD-Simple** (AI goal and quest app), **Youtube-Playlist-Video-Maker**, **suno_wav_downloader**, **Mallang Mongjak** (triple-tile matching web game with online rankings).
 
 MBA, San Francisco State University (with distinction).
